@@ -1,0 +1,17 @@
+name: ai-tools
+channels:
+  - conda-forge
+dependencies:
+  - jupyter
+  - pandas
+  - numpy
+  - ollama-python
+  - pydantic
+  - langchain-community
+  - langchain-openai
+  - pypdf
+  - docarray
+  - pip
+  - pip:
+    - jupyter-ai 
+    - langchain-ollama
